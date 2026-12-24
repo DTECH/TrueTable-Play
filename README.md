@@ -17,7 +17,7 @@ Most Mahjong apps play the game for you: they spot your chances, wait while you 
 - **You declare, and you can be wrong.** You press CLAIM yourself, then CONFIRM it or CANCEL it for free. Confirm a hand that isn't complete, or doesn't score enough, and you pay a penalty to every other player while play carries on. Other calls can be taken back too, like pulling your hand away at a real table.
 - **A real wall.** The dealer rolls the dice, the total picks where the wall breaks, and the tiles are dealt in the real order. You watch the wall shrink as play goes on.
 - **Your hand is yours to arrange.** The game doesn't sort your hand for you. Drag tiles where you want them, add gaps between groups, or tap TIDY to put them in order.
-- **Full scoring.** Every win is scored against all 100 conditions on the REAL Majiang scoring sheet (2017 edition), and chips are paid the way they are at a real table.
+- **Full scoring.** Every win is scored against 99 conditions from the REAL Majiang scoring sheet (2017 edition), and chips are paid the way they are at a real table.
 
 ## What you can play
 
@@ -25,7 +25,7 @@ Most Mahjong apps play the game for you: they spot your chances, wait while you 
 - **Play against the computer.** You sit East and deal, against three computer players whose tiles stay face down. New players start with relaxed clocks, so your own time never runs out; tick **Real clocks** in **Settings → Play** for the full game.
 - **Practice table.** All four hands are face up and you play every seat. Use it to learn the rules move by move, with Undo to step back.
 - **Wi-Fi game test.** A demonstration of hosting and joining a game between phones on the same Wi-Fi, run on pretend phones inside the page. Real Wi-Fi play is coming in the app.
-- **100 ways to score.** Every scoring condition, with example hands drawn in tiles.
+- **Ways to score.** All 99 scoring conditions, with example hands drawn in tiles.
 - **Saved games.** Save a game at any point and give it a name. Watch it back move by move, or pick it up and play on.
 
 ## Your first game
@@ -87,18 +87,19 @@ You're never forced to move. If you need longer, extra time counts up and costs 
 A winning hand earns the points of every scoring condition it meets, up to 50. The game reads the hand every possible way and counts the best reading.
 
 - A **Basic** table counts the ten key conditions, and any complete hand can win.
-- An **Advanced** table counts all 100 and needs at least 5 points to win.
+- An **Advanced** table counts all 99 and needs at least 5 points to win.
 
-Each point is worth 100 chips by default. Win off your own draw and each other player pays double. Win on a discard and the player who threw it pays double, while the other two pay single. You can set up a match of one game or 1, 2, 4 or 8 rounds in **Settings** (the drawer at the bottom of the table, or beside your seat card on a wide screen).
+Each point is worth 100 chips by default. Win off your own draw and each other player pays double. Win on a discard and the player who threw it pays double, while the other two pay single. You can set up a match of one game or 1, 2, 4 or 8 rounds in **Settings** (the drawer at the bottom of the table, or beside the table on a wide screen).
 
 A false CLAIM costs 500 chips to each of the other three players. You can change that in **Settings → Scoring & match**.
 
 ## Getting around the table
 
 - **3D or 2D:** switch at the top right of the table. In 3D, drag to turn the table all the way round and scroll or pinch to zoom. The buttons along the top take you to any player's seat, and **Fit** brings back the whole table. The 2D view looks straight down, with zoom and pan.
-- **Themes:** pick a look for the whole app (Red lacquer, Jade house, Midnight, Ebony or Rosewood) under **Settings → Theme**, then change the board, tile backs or rail if you like.
+- **Themes:** pick a look for the whole app (Red lacquer, Jade house, Midnight, Ebony or Rosewood) under **Settings → Theme**, then change the board, tile backs or rail if you like. You can also give each player one of ten tile racks, or none.
 - **Sounds:** every discard and every call has its own sound. Turn them off, or listen to each one, under **Settings → Play**.
-- **The drawer:** **Messages**, **Settings** and **Debug** live in the tabs at the bottom of the table on a phone, or under your seat card on a wide screen.
+- **The drawer:** **Messages**, **Settings** and **Debug** live in the tabs at the bottom of the table on a phone, or beside the table on a wide screen.
+- **Your buttons on a wide screen:** they sit at the bottom right, level with your tiles. Drag that card by its title to move it to the top.
 
 ## Found a problem?
 
