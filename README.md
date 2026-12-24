@@ -14,14 +14,15 @@ Most Mahjong apps play the game for you: they spot your chances, wait while you 
 
 - **The clock never stops.** Every part of a turn is timed, as in tournament play. If you run over, extra time counts up and costs you chips that are paid to the other players, so slow play has a real price.
 - **No hints.** A button lights up when the rules *allow* a call, never because the call would work. CLAIM can light up on any discard. Seeing that a tile finishes your set, or that you're holding a winning hand, is up to you.
-- **You declare, and you can be wrong.** You press CLAIM yourself. If your hand isn't complete, or doesn't score enough, the claim is turned down and play carries on. After making a call you have a moment to take it back, like pulling your hand away at a real table.
+- **You declare, and you can be wrong.** You press CLAIM yourself, then CONFIRM it or CANCEL it for free. Confirm a hand that isn't complete, or doesn't score enough, and you pay a penalty to every other player while play carries on. Other calls can be taken back too, like pulling your hand away at a real table.
 - **A real wall.** The dealer rolls the dice, the total picks where the wall breaks, and the tiles are dealt in the real order. You watch the wall shrink as play goes on.
-- **Your hand is yours to arrange.** The game doesn't sort your hand for you. Drag tiles where you want them and add gaps between groups.
-- **Full scoring.** Every win is scored against all 100 conditions on the REAL Majiang scoring sheet, and chips are paid the way they are at a real table.
+- **Your hand is yours to arrange.** The game doesn't sort your hand for you. Drag tiles where you want them, add gaps between groups, or tap TIDY to put them in order.
+- **Full scoring.** Every win is scored against all 100 conditions on the REAL Majiang scoring sheet (2017 edition), and chips are paid the way they are at a real table.
 
 ## What you can play
 
-- **Play against the computer.** You sit East and deal, against three computer players whose tiles stay face down. Clocks run in real time. Start here.
+- **Learn to play.** A short guided game that shows you every move and ends with your first win. Start here if you're new.
+- **Play against the computer.** You sit East and deal, against three computer players whose tiles stay face down. New players start with relaxed clocks, so your own time never runs out; tick **Real clocks** in **Settings → Play** for the full game.
 - **Practice table.** All four hands are face up and you play every seat. Use it to learn the rules move by move, with Undo to step back.
 - **Wi-Fi game test.** A demonstration of hosting and joining a game between phones on the same Wi-Fi, run on pretend phones inside the page. Real Wi-Fi play is coming in the app.
 - **100 ways to score.** Every scoring condition, with example hands drawn in tiles.
@@ -30,16 +31,16 @@ Most Mahjong apps play the game for you: they spot your chances, wait while you 
 ## Your first game
 
 1. On the home screen, choose **Play against the computer**. As the dealer you start with 14 tiles; everyone else has 13.
-2. **Discard:** on your turn, tap the tile you want to get rid of.
+2. **Discard:** on your turn, tap the tile you want to get rid of to raise it, then tap it again to discard it.
 3. **Draw:** when the player before you discards, tap **PROCEED** to draw your next tile, or let the short action time run out.
-4. **Take a discard:** tap **TRIO/QUAD** or **STRA**, wait out the 3-second cancel time, then tap the tiles from your hand that go with the discard and tap **PROCEED**.
-5. **Win:** when your 14 tiles make four sets and a pair, tap **CLAIM**. You can win on your own draw or on someone else's discard. The game scores your hand and shows where the chips go.
+4. **Take a discard:** tap **TRIO/QUAD** or **STRA**, then tap the tiles from your hand that go with the discard and tap **PROCEED**.
+5. **Win:** when your 14 tiles make four sets and a pair, tap **CLAIM**, then **CONFIRM**. You can win on your own draw or on someone else's discard. The game scores your hand and shows where the chips go.
 
 The full rules and guides are in the game: tap the **⋯** menu at the table and choose **Rules and guides**, or open them from the home screen. They open over the table while the game goes on, and you can search them.
 
 ## The tiles and the hand
 
-There are 136 tiles: sticks (bamboo), discs (dots) and words (characters), each numbered 1 to 9, plus four winds and three fortunes (dragons). There are four of each tile, and no flowers or seasons.
+There are 136 tiles: sticks (bamboo), discs (dots) and words (characters), each numbered 1 to 9, plus four winds and three fortunes (dragons). There are four of each tile. The eight flowers and seasons are optional: turn them on in **Settings → Scoring & match**.
 
 A winning hand is **four sets and a pair**:
 
@@ -50,7 +51,7 @@ A winning hand is **four sets and a pair**:
 | Quad | Four of the same tile, counted as one set. You draw an extra tile after laying it | Anyone (**TRIO/QUAD**), or from your own hand (**SELF QUAD**) |
 | Pair | Two of the same tile. A winning hand has exactly one | Not called |
 
-Three special hands win without that shape: **Seven Dwarfs** (seven different pairs), **Home of Loners** and **Gallery of All Odds and Ends**. All three must be fully concealed.
+Three special hands win without that shape: **Seven Dwarfs** (seven different pairs), **Total Chaos** (no two tiles could be part of a set) and **Gallery of Odds & Ends** (one of every 1, 9, wind and fortune, plus one more of any of them). All three must be fully concealed.
 
 If several players call the same discard, a **CLAIM** beats a trio or quad, and a trio or quad beats a straight.
 
@@ -62,9 +63,9 @@ If several players call the same discard, a **CLAIM** beats a trio or quad, and 
 | **TRIO/QUAD** | Call a trio or quad on the discard |
 | **CLAIM** | Declare a win: on your own draw, on a discard, or by robbing a quad |
 | **SELF QUAD** | Lay four identical tiles from your hand, on your turn |
-| **PROCEED** | Draw your tile, or confirm the tiles you picked |
-| **CANCEL** | Take back a call during the cancel time, or stop picking tiles |
-| **SORT** | Put your hand in order (lights up only when it's out of order) |
+| **PROCEED** | Draw your tile, or confirm the tiles you picked. It reads **CONFIRM** while your CLAIM is waiting |
+| **CANCEL** | Take back a call |
+| **TIDY** | Put your hand in order (lights up only when it's out of order) |
 | **+ GAP** | Add a space you can drag between groups of tiles |
 
 ## The clocks
@@ -73,9 +74,11 @@ If several players call the same discard, a **CLAIM** beats a trio or quad, and 
 |---|---|---|
 | Opening time | 12 s | The dealer's first discard |
 | Discard time | 4 s | Every later discard |
-| Action time | 5 s | Calling a discard and picking tiles |
-| Cancel time | 3 s | Taking back a call |
-| Extra time | Open | Starts when your time runs out |
+| Action time | 5 s | Calling a discard |
+| Cancel time | 3 s | Other players calling over a call |
+| Extra time | Open | Starts when your time runs out, and counts from the tap after you make a call |
+
+**Settings → Clocks & wall** has a game speed (Novice, Standard, Experienced or Fast) and every time as a number you can change.
 
 You're never forced to move. If you need longer, extra time counts up and costs 3 chips a second. Acting before your clock runs out earns the unused time as credit. At the end of the game, credits and charges settle between the players: slow players pay quick ones.
 
@@ -88,10 +91,13 @@ A winning hand earns the points of every scoring condition it meets, up to 50. T
 
 Each point is worth 100 chips by default. Win off your own draw and each other player pays double. Win on a discard and the player who threw it pays double, while the other two pay single. You can set up a match of one game or 1, 2, 4 or 8 rounds in **Settings** (the drawer at the bottom of the table, or beside your seat card on a wide screen).
 
+A false CLAIM costs 500 chips to each of the other three players. You can change that in **Settings → Scoring & match**.
+
 ## Getting around the table
 
 - **3D or 2D:** switch at the top right of the table. In 3D, drag to turn the table all the way round and scroll or pinch to zoom. The buttons along the top take you to any player's seat, and **Fit** brings back the whole table. The 2D view looks straight down, with zoom and pan.
 - **Themes:** pick a look for the whole app (Red lacquer, Jade house, Midnight, Ebony or Rosewood) under **Settings → Theme**, then change the board, tile backs or rail if you like.
+- **Sounds:** every discard and every call has its own sound. Turn them off, or listen to each one, under **Settings → Play**.
 - **The drawer:** **Messages**, **Settings** and **Debug** live in the tabs at the bottom of the table on a phone, or under your seat card on a wide screen.
 
 ## Found a problem?
