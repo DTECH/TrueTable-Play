@@ -84,7 +84,7 @@ You're never forced to move. If you need longer, extra time counts up and costs 
 
 ## Scoring
 
-A winning hand earns the points of every scoring condition it meets, up to 50. The game reads the hand every possible way and counts the best reading.
+A winning hand earns the points of every scoring condition it meets, up to 50. The game reads the hand every possible way and counts the best reading. A pattern made twice from different sets, such as Two Sisters, scores twice.
 
 - A **Basic** table counts the ten key conditions, and any complete hand can win.
 - An **Advanced** table counts all 99 and needs at least 5 points to win.
