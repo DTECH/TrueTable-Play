@@ -84,7 +84,7 @@ You're never forced to move. If you need longer, extra time counts up and costs 
 
 ## Scoring
 
-A winning hand earns the points of every scoring condition it meets, up to 50. The game reads the hand every possible way and counts the best reading. A pattern made twice from different sets, such as Two Sisters, scores twice.
+A winning hand earns the points of every scoring condition it meets, up to 50. The game reads the hand every possible way and counts the best reading. A pattern made twice from different sets, such as Two Sisters, scores twice. Two Sisters also adds 4 points to Dual Twin Straights and 2 to Dual Baby Dragons when both suits match.
 
 - A **Basic** table counts the ten key conditions, and any complete hand can win.
 - An **Advanced** table counts all 99 and needs at least 5 points to win.
@@ -99,7 +99,7 @@ A false CLAIM costs 500 chips to each of the other three players. You can change
 - **Themes:** pick a look for the whole app (Red lacquer, Jade house, Midnight, Ebony or Rosewood) under **Settings → Theme**, then change the board, tile backs or rail if you like. You can also give each player one of ten tile racks, or none.
 - **Sounds:** every discard and every call has its own sound. Turn them off, or listen to each one, under **Settings → Play**.
 - **The drawer:** **Messages**, **Settings** and **Debug** live in the tabs at the bottom of the table on a phone, or beside the table on a wide screen.
-- **Your buttons on a wide screen:** they sit at the bottom right, level with your tiles. Drag that card by its title to move it to the top.
+- **Your buttons on a wide screen:** they sit at the bottom right, level with your tiles. Drag that card by its title, up to move it to the top, or sideways to move the whole panel (buttons, messages and settings) to the left of the table for left-handed play. The small icon at the end of the tabs and **Settings > Play > Side panel** do the same.
 
 ## Found a problem?
 
