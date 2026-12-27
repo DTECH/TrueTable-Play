@@ -21,8 +21,9 @@ Most Mahjong apps play the game for you: they spot your chances, wait while you 
 
 ## What you can play
 
+- **The main menu** shows your table. If a game is under way, **Continue** takes you straight back to it.
 - **Learn to play.** A short guided game that shows you every move and ends with your first win. Start here if you're new.
-- **Play against the computer.** You sit East and deal, against three computer players whose tiles stay face down. New players start with relaxed clocks, so your own time never runs out; tick **Real clocks** in **Settings → Play** for the full game.
+- **Play against the computer.** You sit East and deal, against three computer players whose tiles stay face down. The clocks start relaxed, so your own time never runs out, unless you choose **I know Mahjong** on your first visit, which turns the real clocks on. Switch any time with **Real clocks** in **Settings → Play**.
 - **Practice table.** All four hands are face up and you play every seat. Use it to learn the rules move by move, with Undo to step back.
 - **Wi-Fi game test.** A demonstration of hosting and joining a game between phones on the same Wi-Fi, run on pretend phones inside the page. Real Wi-Fi play is coming in the app.
 - **Ways to score.** All 99 scoring conditions, with example hands drawn in tiles.
@@ -30,13 +31,13 @@ Most Mahjong apps play the game for you: they spot your chances, wait while you 
 
 ## Your first game
 
-1. On the home screen, choose **Play against the computer**. As the dealer you start with 14 tiles; everyone else has 13.
+1. On the main menu, choose **Start a game**, then roll the dice. (On your first visit, tap **I know Mahjong** to see that button, or **Learn to play** for the guided game.) As the dealer you start with 14 tiles; everyone else has 13.
 2. **Discard:** on your turn, tap the tile you want to get rid of to raise it, then tap it again to discard it.
 3. **Draw:** when the player before you discards, tap **PROCEED** to draw your next tile, or let the short action time run out.
 4. **Take a discard:** tap **TRIO/QUAD** or **STRA**, then tap the tiles from your hand that go with the discard and tap **PROCEED**.
 5. **Win:** when your 14 tiles make four sets and a pair, tap **CLAIM**, then **CONFIRM**. You can win on your own draw or on someone else's discard. The game scores your hand and shows where the chips go.
 
-The full rules and guides are in the game: tap the **⋯** menu at the table and choose **Rules and guides**, or open them from the home screen. They open over the table while the game goes on, and you can search them.
+The full rules and guides are in the game: tap the **⋯** menu at the table and choose **Rules and guides**, or open them from the main menu. At the table they open over the game while it goes on, and you can search them.
 
 ## The tiles and the hand
 
@@ -96,10 +97,12 @@ A false CLAIM costs 500 chips to each of the other three players. You can change
 ## Getting around the table
 
 - **3D or 2D:** switch at the top right of the table. In 3D, drag to turn the table all the way round and scroll or pinch to zoom. The buttons along the top take you to any player's seat, and **Fit** brings back the whole table. The 2D view looks straight down, with zoom and pan.
-- **Themes:** pick a look for the whole app (Red lacquer, Jade house, Midnight, Ebony or Rosewood) under **Settings → Theme**, then change the board, tile backs or rail if you like. You can also give each player one of ten tile racks, or none.
+- **Themes:** pick a look for the whole app (Red lacquer, Jade house, Midnight, Ebony or Rosewood) under **Settings → Theme**, then change the board, tile backs or rail if you like. New players start with Midnight. You can also give each player one of ten tile racks, or none.
 - **Sounds:** every discard and every call has its own sound. Turn them off, or listen to each one, under **Settings → Play**.
 - **The drawer:** **Messages**, **Settings** and **Debug** live in the tabs at the bottom of the table on a phone, or beside the table on a wide screen.
-- **Your buttons on a wide screen:** they sit at the bottom right, level with your tiles. Drag that card by its title, up to move it to the top, or sideways to move the whole panel (buttons, messages and settings) to the left of the table for left-handed play. The small icon at the end of the tabs and **Settings > Play > Side panel** do the same.
+- **Your buttons on a wide screen:** they sit at the bottom right, level with your tiles. Drag that card by its title, up to move it to the top, or sideways to move the whole panel (buttons, messages and settings) to the left of the table for left-handed play. The small icon at the end of the tabs and **Settings → Play → Your buttons** do the same.
+- **Your buttons on a tablet held upright:** the buttons and the messages sit side by side under the table. Drag either one across, or tap the two lines beside **You**, and they change places.
+- **Settings from the main menu:** choose **Settings** to change the theme, clocks, scoring and the rest before you start.
 
 ## Found a problem?
 
