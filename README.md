@@ -96,7 +96,8 @@ A false CLAIM costs 500 chips to each of the other three players. You can change
 
 ## Getting around the table
 
-- **3D or 2D:** switch at the top right of the table. In 3D, drag to turn the table all the way round and scroll or pinch to zoom. The buttons along the top take you to any player's seat, and **Fit** brings back the whole table. The 2D view looks straight down, with zoom and pan.
+- **3D or 2D:** switch at the top right of the table. In 3D, drag to turn the table all the way round and scroll or pinch to zoom. The buttons along the top take you to any player's seat, and **Fit** brings back the whole table. The 2D view looks straight down: pinch or scroll to zoom, drag to move around, and double-tap to zoom in or back out.
+- **The magnifying glass on a phone:** tap it for the zoom buttons, which fold away by themselves. Drag it to another edge if it covers something, and it stays there.
 - **Themes:** pick a look for the whole app (Red lacquer, Jade house, Midnight, Ebony or Rosewood) under **Settings → Theme**, then change the board, tile backs or rail if you like. New players start with Midnight. You can also give each player one of ten tile racks, or none.
 - **Sounds:** every discard and every call has its own sound. Turn them off, or listen to each one, under **Settings → Play**.
 - **The drawer:** **Messages**, **Settings** and **Debug** live in the tabs at the bottom of the table on a phone, or beside the table on a wide screen.
