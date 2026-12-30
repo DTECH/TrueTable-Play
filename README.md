@@ -17,7 +17,7 @@ Most Mahjong apps play the game for you: they spot your chances, wait while you 
 - **You declare, and you can be wrong.** You press CLAIM yourself, then CONFIRM it or CANCEL it for free. Confirm a hand that isn't complete, or doesn't score enough, and you pay a penalty to every other player while play carries on. Other calls can be taken back too, like pulling your hand away at a real table.
 - **A real wall.** The dealer rolls the dice, the total picks where the wall breaks, and the tiles are dealt in the real order. You watch the wall shrink as play goes on.
 - **Your hand is yours to arrange.** Your tiles come up in the order they left the wall, and the game never sorts them for you. Drag tiles where you want them, add gaps between groups, or tap TIDY to put them in order. Your layout is kept if you leave and come back. (Prefer a sorted start? Turn on **Sort my opening hand** in **Settings → Play**.)
-- **Full scoring.** Every win is scored against 99 conditions from the REAL Majiang scoring sheet (2017 edition), and chips are paid the way they are at a real table.
+- **Full scoring.** Every win is scored against 99 conditions, and chips are paid the way they are at a real table.
 
 ## What you can play
 
