@@ -16,14 +16,14 @@ Most Mahjong apps play the game for you: they spot your chances, wait while you 
 - **No hints.** A button lights up when the rules *allow* a call, never because the call would work. CLAIM can light up on any discard. Seeing that a tile finishes your set, or that you're holding a winning hand, is up to you.
 - **You declare, and you can be wrong.** You press CLAIM yourself, then CONFIRM it or CANCEL it for free. Confirm a hand that isn't complete, or doesn't score enough, and you pay a penalty to every other player while play carries on. Other calls can be taken back too, like pulling your hand away at a real table.
 - **A real wall.** The dealer rolls the dice, the total picks where the wall breaks, and the tiles are dealt in the real order. You watch the wall shrink as play goes on.
-- **Your hand is yours to arrange.** The game doesn't sort your hand for you. Drag tiles where you want them, add gaps between groups, or tap TIDY to put them in order.
+- **Your hand is yours to arrange.** Your tiles come up in the order they left the wall, and the game never sorts them for you. Drag tiles where you want them, add gaps between groups, or tap TIDY to put them in order. Your layout is kept if you leave and come back. (Prefer a sorted start? Turn on **Sort my opening hand** in **Settings → Play**.)
 - **Full scoring.** Every win is scored against 99 conditions from the REAL Majiang scoring sheet (2017 edition), and chips are paid the way they are at a real table.
 
 ## What you can play
 
 - **The main menu** shows your table. If a game is under way, **Continue** takes you straight back to it.
 - **Learn to play.** A short guided game that shows you every move and ends with your first win. Start here if you're new.
-- **Play against the computer.** You sit East and deal, against three computer players whose tiles stay face down. The clocks start relaxed, so your own time never runs out, unless you choose **I know Mahjong** on your first visit, which turns the real clocks on. Switch any time with **Real clocks** in **Settings → Play**.
+- **Play against the computer.** You sit East and deal, against three robots whose tiles stay face down. The clocks start relaxed, so your own time never runs out, unless you choose **I know Mahjong** on your first visit, which turns the real clocks on. Switch any time with **Real clocks** in **Settings → Play**.
 - **Practice table.** All four hands are face up and you play every seat. Use it to learn the rules move by move, with Undo to step back.
 - **Wi-Fi game test.** A demonstration of hosting and joining a game between phones on the same Wi-Fi, run on pretend phones inside the page. Real Wi-Fi play is coming in the app.
 - **Ways to score.** All 99 scoring conditions, with example hands drawn in tiles.
@@ -49,7 +49,7 @@ A winning hand is **four sets and a pair**:
 |---|---|---|
 | Straight | Three numbers in a row, same suit | Only the next player (**STRA**) |
 | Trio | Three of the same tile | Anyone (**TRIO/QUAD**) |
-| Quad | Four of the same tile, counted as one set. You draw an extra tile after laying it | Anyone (**TRIO/QUAD**), or from your own hand (**SELF QUAD**) |
+| Quad | Four of the same tile, counted as one set. You draw an extra tile from the back end of the wall (the stack outlined in red) after laying it | Anyone (**TRIO/QUAD**), or from your own hand (**SELF QUAD**) |
 | Pair | Two of the same tile. A winning hand has exactly one | Not called |
 
 Three special hands win without that shape: **Seven Dwarfs** (seven different pairs), **Total Chaos** (no two tiles could be part of a set) and **Gallery of Odds & Ends** (one of every 1, 9, wind and fortune, plus one more of any of them). All three must be fully concealed.
@@ -63,10 +63,10 @@ If several players call the same discard, a **CLAIM** beats a trio or quad, and 
 | **STRA** | Call a straight on the discard (next player only) |
 | **TRIO/QUAD** | Call a trio or quad on the discard |
 | **CLAIM** | Declare a win: on your own draw, on a discard, or by robbing a quad |
-| **SELF QUAD** | Lay four identical tiles from your hand, on your turn |
+| **SELF QUAD** | On your turn, lay four identical tiles from your hand, or add the fourth tile to a trio you have on the table |
 | **PROCEED** | Draw your tile, or confirm the tiles you picked. It reads **CONFIRM** while your CLAIM is waiting |
-| **CANCEL** | Take back a call |
-| **TIDY** | Put your hand in order (lights up only when it's out of order) |
+| **CANCEL** | Take back a call. On your own turn, CLAIM or SELF QUAD lights up again, while your extra time runs |
+| **TIDY** | Put your hand in order |
 | **+ GAP** | Add a space you can drag between groups of tiles |
 
 ## The clocks
@@ -90,7 +90,7 @@ A winning hand earns the points of every scoring condition it meets, up to 50. T
 - A **Basic** table counts the ten key conditions, and any complete hand can win.
 - An **Advanced** table counts all 99 and needs at least 5 points to win.
 
-Each point is worth 100 chips by default. Win off your own draw and each other player pays double. Win on a discard and the player who threw it pays double, while the other two pay single. You can set up a match of one game or 1, 2, 4 or 8 rounds in **Settings** (the drawer at the bottom of the table, or beside the table on a wide screen).
+Each point is worth 100 chips by default. Win off your own draw and each other player pays double. Win on a discard and the player who threw it pays double, while the other two pay single. You can set up a match of one game or 1, 2, 4 or 8 rounds in **Settings** (the drawer at the bottom of the table, or beside the table on a wide screen). A round ends when the deal has passed four times; the dealer keeps the deal after a win or a game nobody wins, so a round can take more than four games. A match of rounds ends with a final results table.
 
 A false CLAIM costs 500 chips to each of the other three players. You can change that in **Settings → Scoring & match**.
 
